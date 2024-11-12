@@ -30,9 +30,9 @@ type: subject
 - 제목은 **개조식 구문**으로 작성합니다. (완전한 서술형 문장이 아닌 간결하고 요점적인 서술을 사용)
 
 ### 예시
-- `Fixed` → `Fix`
-- `Added` → `Add`
-- `Modified` → `Modify`
+- `fixed` → `fix`
+- `added` → `add`
+- `modified` → `modify`
 
 ---
 
